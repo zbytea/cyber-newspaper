@@ -2,7 +2,7 @@
 
 > **2026-11-21 版本管理**：按用户要求，GitHub仓库已改为公开：`https://github.com/ava131/cyber-newspaper`，主分支`main`。新增`README.md`说明现有功能、代码与Agent分工、运行命令及未完成事项。历期成品和复现材料纳入版本管理；本机`config/mail.json`、`.local/`、生成邮件、页面检查截图及Python缓存不入仓。邮件测试改用示例配置，可在没有真实邮件账号和钥匙串凭证的环境运行。
 
-> **2026-11-21 QQ邮件首投成功提交**：已配置`1144709817@qq.com`发至`otis_chang@163.com`。新增`pipeline/mail_delivery.py`及本机配置页`pipeline/mail_setup.py`；正文为天气与四栏导读，附件为完整六版HTML。用户已通过本机页面填写授权码，Mac钥匙串读取及真实QQ认证成功。15:25:15北京时间，QQ服务器接受首封周末刊（`accepted`）；163实际收件待用户确认。同一期重复投递已拦截，8项离线测试通过。操作见`config/MAIL_SETUP.md`。尚未设置定时投递。
+> **2026-11-21 QQ邮件首投成功提交**：发件人与收件人地址仅保存在本机配置中。新增`pipeline/mail_delivery.py`及本机配置页`pipeline/mail_setup.py`；正文为天气与四栏导读，附件为完整六版HTML。用户已通过本机页面填写授权码，Mac钥匙串读取及真实QQ认证成功。15:25:15北京时间，QQ服务器接受首封周末刊（`accepted`）；163实际收件待用户确认。同一期重复投递已拦截，8项离线测试通过。操作见`config/MAIL_SETUP.md`。尚未设置定时投递。
 
 > **2026-11-21 周末刊（最新）**：成品 `cyber-daily-2026-11-21.html`，四栏目六版，7,471个稿件非空白字符、46块、71段。新增头版「吴江·汾湖」天气条：当前预报、温度区间、风、降水概率、日落与次日天气。天气从Open-Meteo按汾湖（黎里）坐标点读取，带北京时间；中文天气、风向和提醒由程序规则生成，不计入LLM稿件。偏好保存于 `config/weather.json`，同日采集时默认一并获取天气；当期原始响应在 `data/editions/2026-11-21/raw/weather_open_meteo.json`。
 
